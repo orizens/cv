@@ -10,6 +10,10 @@
     "projectsTitle": "Highlights:",
     "projects": [
       [
+        "AI-first delivery",
+        "Coding agents (Claude Code) carry much of the hands-on implementation while I spend my time on problem framing, direction, review and integration. I structure codebases, specs and tests so agents work well in them, review output critically, course-correct, and keep full accountability for what ships."
+      ],
+      [
         "Tech",
         "React, React Native, Node.js, Cloudflare, GitHub Actions, Tailwind, shadcn/ui, TanStack."
       ]
@@ -26,6 +30,10 @@
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
+      [
+        "AI-first workflow",
+        "Drove coding agents as a primary way of building: delegated implementation, reviewed output critically against TDD and E2E safety nets, and kept full ownership of what shipped. Mentored the team on doing the same."
+      ],
       [
         "E2E infrastructure",
         "Redesigned E2E infrastructure with base fixtures and simplified reusable components for E2E and visual regression tests."
