@@ -71,12 +71,12 @@
 
   /* Compact identity header replaces the cosmic hero */
   :where(html:not(.print-color)) .print-header {
-    background: rgb(24, 40, 60) !important;
-    color: var(--on-night) !important;
+    background: transparent !important;
+    color: #111827 !important;
     margin: 0 0 6pt;
-    padding: 8pt 12pt;
-    border-radius: 4pt;
-    border-bottom: none;
+    padding: 0 0 6pt;
+    border-radius: 0;
+    border-bottom: 1pt solid #111827;
   }
 
   :where(html:not(.print-color)) .print-header-row {
@@ -90,12 +90,12 @@
     font-family: Georgia, "Times New Roman", serif;
     font-size: 20pt;
     margin: 0 0 2pt;
-    color: var(--on-night) !important;
+    color: #111827 !important;
   }
 
   :where(html:not(.print-color)) .print-role {
     font-size: 10pt;
-    color: var(--on-night-muted) !important;
+    color: #374151 !important;
   }
 
   :where(html:not(.print-color)) .print-contact-list {
@@ -104,7 +104,7 @@
     gap: 4pt 14pt;
     margin-top: 6pt;
     font-size: 8.5pt;
-    color: var(--on-night-muted) !important;
+    color: #374151 !important;
   }
 
   :where(html:not(.print-color)) .cv-body {
