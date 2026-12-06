@@ -19,6 +19,10 @@ AI product engineer. Builds generative AI features (Gemini, OpenAI, speech recog
 
 ## Experience
 
+**AI Product Engineer - Freelance** (Jul 2026 – Present)
+Helping companies embrace AI to accelerate development; consulting to startups on AI adoption and software architecture. Delivered end-to-end fullstack engineering, with web and mobile apps shipped to the app stores.
+Tech: React, React Native, Node.js, Cloudflare, GitHub Actions, Tailwind, shadcn/ui, TanStack.
+
 **Senior Software Engineer, Lead UI - Zscaler** (Nov 2025 – Jun 2026)
 Mentored 5+ engineers while architecting scalable UI with React, TypeScript and Playwright; set TDD standards for the team.
 Tech: React, Vite, MUI, TypeScript, Tanstack-Table, GraphQL, Tanstack-Query, Vitest, Playwright, CSS, GitHub Actions.
