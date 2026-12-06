@@ -1,13 +1,13 @@
 {
   "name": "Oren Farhi",
   "title": "AI Product Engineer",
-  "subtitle": "Product Engineer | Frontend | AI-Native | Agentic UI",
+  "subtitle": "Staff Frontend Engineer | Senior Full-Stack Software Engineer | LLM & Agentic AI",
   "avatarUrl": "//www.gravatar.com/avatar/10036b8b167326fa6edfd2ad38c01ddc?s=512",
   "summary": [
-    "20+ years building web and mobile products end-to-end, from UI/UX to full-stack delivery in React, TypeScript and Node.js.",
-    "Builds generative AI features with LLMs (Gemini, OpenAI): few-shot prompt design, structured JSON output, speech recognition and text-to-speech; ships on-device ML with TensorFlow Lite.",
-    "Engineers accessible design systems: design tokens and component libraries (Storybook, shadcn/ui, Chakra UI).",
-    "Works AI-first: coding agents (Claude Code) do much of the hands-on implementation while I focus on problem framing, direction, review and integration, and stay fully accountable for what ships. Architecture and security stay <span class=\"nowrap\">human-led</span>; mentors engineers in TDD and BDD.",
+    "Senior / Staff frontend and full-stack engineer: 20+ years shipping web and mobile products in React, TypeScript, Node.js.",
+    "Builds LLM-powered features with Gemini and OpenAI: prompt design, structured output, RAG, fine-tuning, evaluation frameworks and agentic / tool-use systems; speech AI and on-device ML (TensorFlow Lite).",
+    "Technical leader and people manager (1:1s, performance feedback, career growth); led Tikal's JavaScript group of 20+ engineers; rolled out AI coding tools to 10+ developers at HighRes BioSolutions.",
+    "Cut build and CI times by 70%+ at HighRes BioSolutions and shipped 230+ E2E scenarios at Rivery; builds accessible design systems. AI-augmented with Claude Code and Copilot; architecture, security and review stay <span class=\"nowrap\">human-led</span>.",
     "1.3M+ monthly npm downloads for <span class=\"nowrap\">ngx-infinite-scroll</span>; author of <strong><a href=\"https://link.springer.com/book/10.1007/978-1-4842-2620-9\" target=\"_blank\">Reactive Programming with Angular and NGRX</a> (Springer)</strong>."
   ]
 }

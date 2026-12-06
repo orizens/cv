@@ -3,8 +3,7 @@
     "TypeScript",
     "JavaScript",
     "HTML",
-    "CSS",
-    "SCSS"
+    "CSS"
   ],
   "libraries": [
     "React",
@@ -15,32 +14,32 @@
     "NgRx",
     "Tailwind",
     "Chakra UI",
-    "Redux",
     "MUI"
   ],
   "ai": [
     "LLM Integration",
     "Generative AI",
+    "RAG",
+    "Fine-Tuning",
+    "LLM Evaluation",
+    "AI Agents / Tool Use",
     "Gemini API",
     "OpenAI API",
-    "Prompt Design",
-    "Structured Output",
-    "Speech Recognition",
-    "Text-to-Speech",
-    "On-Device ML",
+    "Vertex AI",
+    "Prompt Engineering",
+    "Speech AI",
     "TensorFlow Lite",
-    "AI-Assisted Development",
     "Claude Code",
     "GitHub Copilot"
   ],
   "design": [
     "Design Systems",
     "Design Tokens",
-    "Component Libraries",
     "Storybook",
     "shadcn/ui",
     "UI/UX",
-    "Accessibility",
+    "Responsive Design",
+    "Accessibility (ARIA)",
     "i18n / RTL"
   ],
   "frameworks": [
@@ -48,7 +47,10 @@
     "Electron",
     "Node.js",
     "REST",
-    "GraphQL"
+    "GraphQL",
+    "Firebase",
+    "Google Cloud",
+    "AWS"
   ],
   "testing": [
     "Playwright",
@@ -61,12 +63,13 @@
   "other": [
     "CI/CD",
     "GitHub Actions",
-    "Technical Leadership",
-    "Mentoring",
-    "Architecture",
-    "Technical Strategy",
-    "Cross-Team Collaboration",
     "Vite",
-    "AWS"
+    "Bun",
+    "Feature Flags",
+    "Authentication",
+    "HIPAA",
+    "Engineering Management",
+    "Mentoring",
+    "Architecture"
   ]
 }

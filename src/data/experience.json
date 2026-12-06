@@ -1,21 +1,25 @@
 [
   {
     "id": "freelance-fullstack",
-    "role": "AI Product Engineer",
+    "role": "AI Product Engineer & Consultant",
     "date": "Jul 2026 - Present",
-    "company": "Freelance",
-    "tagline": "Helping companies embrace AI to accelerate development; consulting to startups on AI adoption and software architecture. Delivered end-to-end fullstack engineering, with web and mobile apps shipped to the app stores.",
+    "company": "Orizens (Independent Consulting)",
+    "tagline": "Helps startups adopt AI and ship faster: architecture, code and security audits, oversight of external dev agencies, and full-stack delivery of web and mobile apps shipped to Google Play and the App Store.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
       [
-        "AI-first delivery",
-        "Coding agents (Claude Code) carry much of the hands-on implementation while I spend my time on problem framing, direction, review and integration. I structure codebases, specs and tests so agents work well in them, review output critically, course-correct, and keep full accountability for what ships."
+        "LLM features",
+        "Builds generative AI features with Gemini and OpenAI: prompt design, structured output, RAG, speech AI."
+      ],
+      [
+        "AI-augmented delivery",
+        "Runs parallel Claude Code agents on separate worktrees, with specs, tests and code review keeping quality human-led."
       ],
       [
         "Tech",
-        "React, React Native, Node.js, Cloudflare, GitHub Actions, Tailwind, shadcn/ui, TanStack."
+        "React, React Native (Expo), TypeScript, Node.js, Firebase / Firestore, Cloudflare, Tailwind, shadcn/ui, TanStack."
       ]
     ],
     "highlight": false
@@ -25,22 +29,22 @@
     "role": "Senior Software Engineer, Lead UI",
     "date": "Nov 2025 - Jun 2026",
     "company": "Zscaler",
-    "tagline": "Mentored 5+ engineers while architecting scalable UI with React, TypeScript and Playwright; set TDD standards for the team.",
+    "tagline": "Led UI on Zscaler's enterprise security console: mentored 5+ engineers and set TDD standards for React and TypeScript.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
       [
-        "AI-first workflow",
-        "Drove coding agents as a primary way of building: delegated implementation, reviewed output critically against TDD and E2E safety nets, and kept full ownership of what shipped. Mentored the team on doing the same."
+        "E2E infrastructure",
+        "Redesigned E2E infrastructure with base fixtures and reusable components for E2E and visual regression tests; cut build times with Vite and Bun."
       ],
       [
-        "E2E infrastructure",
-        "Redesigned E2E infrastructure with base fixtures and simplified reusable components for E2E and visual regression tests."
+        "AI-augmented workflow",
+        "Brought AI coding agents into the team workflow behind TDD and E2E safety nets and critical code review."
       ],
       [
         "Tech",
-        "React, Vite, MUI, TypeScript, TanStack Table, GraphQL, TanStack Query, Vitest, Playwright, CSS, GitHub Actions."
+        "React, Vite, MUI, TypeScript, TanStack Table and Query, GraphQL, Vitest, Playwright, GitHub Actions."
       ]
     ],
     "highlight": false
@@ -50,18 +54,22 @@
     "role": "Senior Software Engineer, Lead UI",
     "date": "Aug 2024 - Nov 2025",
     "company": "HighRes BioSolutions",
-    "tagline": "Introduced BDD with Playwright to reduce UI production bugs; mentored the team and established React and TypeScript best practices.",
+    "tagline": "Led UI for life-science lab automation software; introduced BDD with Playwright to reduce UI production bugs and set React and TypeScript best practices.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
       [
-        "Architecture & delivery",
-        "Designed, built and shipped UI with React and Playwright."
+        "CI and build speed",
+        "Cut build and CI run times for unit and E2E tests by 70%+ (Vite, Bun)."
+      ],
+      [
+        "AI adoption",
+        "Rolled out GitHub Copilot and agentic coding tools with shared AI conventions to 10+ developers."
       ],
       [
         "Tech",
-        "React, Vite, TypeScript, Tailwind, TanStack Query, CSS, Playwright (component and integration testing)."
+        "React, Vite, TypeScript, Tailwind, TanStack Query, Playwright (component and integration testing)."
       ]
     ],
     "highlight": false
@@ -92,26 +100,26 @@
     "role": "Senior Frontend Tech Lead",
     "date": "May 2022 - Nov 2023",
     "company": "Rivery",
-    "tagline": "Led the migration from Angular 1 to React, Redux and RTK Query; designed the architecture and integrated Chakra UI with the backend team.",
+    "tagline": "Led the Angular 1 to React, Redux and RTK Query migration and its architecture; integrated Chakra UI.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
       [
         "Build performance",
-        "35% shorter dev builds and 55% shorter prod builds after refactoring the codebase and updating the tech stack."
+        "35% faster dev builds and 55% faster prod builds after refactoring the codebase and tech stack."
       ],
       [
         "E2E",
-        "230+ Cypress user scenarios shipped, growing E2E coverage from zero while coaching the team on TDD."
+        "230+ Cypress user scenarios shipped, growing E2E coverage from zero while coaching 4 engineers on TDD."
       ],
       [
-        "Mentoring",
-        "4 engineers coached through code reviews, pairing sessions and React testing discussions."
+        "Growth",
+        "Built signup funnels, onboarding flows and analytics instrumentation, released behind feature flags."
       ],
       [
         "Tech",
-        "React, Redux Toolkit, RTK Query, TypeScript, Chakra UI, SCSS, Cypress (+ Cypress Cloud), Cucumber/Gherkin, Testing Library, Storybook, Git, GitHub Actions."
+        "React, Redux Toolkit, RTK Query, TypeScript, Chakra UI, Cypress, Cucumber, Testing Library, Storybook, GitHub Actions."
       ]
     ],
     "highlight": false
@@ -121,22 +129,14 @@
     "role": "Head of Frontend Engineering",
     "date": "Sep 2021 - May 2022",
     "company": "1Care.ai",
-    "tagline": "Directed frontend development of web and mobile applications with a team of 3 engineers.",
+    "tagline": "Directed web and mobile frontend for a healthcare platform (HIPAA), managing 3 engineers.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "Highlights:",
     "projects": [
       [
-        "Architecture",
-        "Made code interchangeable between web and mobile."
-      ],
-      [
-        "Delivery",
-        "Planned weekly tasks in Jira and defined UX solutions for UI challenges."
-      ],
-      [
         "Tech",
-        "React, React Native (Android/iOS), TypeScript, Redux, Redux Toolkit, Blueprint, SCSS, Cypress, Cucumber/Gherkin, Jest, Testing Library, Jira, GraphQL, AWS/Amplify, Git."
+        "React, React Native (Android/iOS), TypeScript, Redux Toolkit, GraphQL, Cypress, Jest, Testing Library, AWS Amplify."
       ]
     ],
     "highlight": false
@@ -146,14 +146,9 @@
     "role": "Senior Frontend Engineer",
     "date": "Jun 2018 - Sep 2021",
     "company": "Tangent Logic",
-    "tagline": "Built reusable, well-tested web applications with React, Redux, Angular, TypeScript and NgRx.",
-    "clientTitle": "Consulting:",
-    "clients": [
-      [
-        "Lifion",
-        "Delivered frontend development and code reviews with React, Node.js, Jest, Testing Library, TypeScript and Sass."
-      ]
-    ],
+    "tagline": "Built reusable, well-tested web apps with React, Redux, Angular, TypeScript and NgRx; frontend and code reviews for client Lifion.",
+    "clientTitle": "",
+    "clients": [],
     "projectsTitle": "",
     "projects": [],
     "highlight": true
@@ -163,7 +158,7 @@
     "role": "Independent Frontend Consultant",
     "date": "Feb 2016 - Jun 2018",
     "company": "Orizens (Self-Employed)",
-    "tagline": "Built web applications with React, Angular, Redux, NgRx, TypeScript and CI/CD; created ReadM and open-source npm packages (see Projects).",
+    "tagline": "Built web applications with React, Angular, Redux, NgRx and TypeScript; created ReadM and open-source npm packages.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "",
@@ -175,7 +170,7 @@
     "role": "Frontend Architect",
     "date": "Aug 2010 - Feb 2016",
     "company": "Tikal Knowledge",
-    "tagline": "Led Tikal's JavaScript group: recruited experts, hosted JS workshops and consulted for customers on Angular, Backbone and React applications.",
+    "tagline": "Tech-led Tikal's JavaScript group of 20+ engineers: recruiting, JS workshops, Angular and React consulting.",
     "clientTitle": "",
     "clients": [],
     "projectsTitle": "",
@@ -192,7 +187,8 @@
     "clients": [],
     "projectsTitle": "",
     "projects": [],
-    "highlight": false
+    "highlight": false,
+    "earlier": true
   },
   {
     "id": "orizens-freelance",
@@ -204,6 +200,7 @@
     "clients": [],
     "projectsTitle": "",
     "projects": [],
-    "highlight": false
+    "highlight": false,
+    "earlier": true
   }
 ]

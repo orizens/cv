@@ -1,11 +1,13 @@
 ---
 import Icon from "@components/ui/Icon.astro";
-import type { EducationItem } from "../../types/cv";
+import type { EducationItem, LanguageItem } from "../../types/cv";
 
 interface Props {
   education: EducationItem[];
+  /** Printed under Education (saves a card in the 2-page print) */
+  languages?: LanguageItem[];
 }
-const { education } = Astro.props;
+const { education, languages = [] } = Astro.props;
 ---
 
 <div class="card">
@@ -15,12 +17,22 @@ const { education } = Astro.props;
   </h2>
   {
     education.map(({ institution, degree, years }) => (
-      <div class="education-item">
+      <>
+      <div class="education-item print-hide">
         <h3>{institution}</h3>
         <p>
           {degree}, {years}
         </p>
       </div>
+      <p class="print-only">{degree}, {institution}, {years}</p>
+      </>
     ))
+  }
+  {
+    languages.length > 0 && (
+      <p class="print-only">
+        Languages: {languages.map((l) => `${l.name} (${l.proficiency})`).join(", ")}
+      </p>
+    )
   }
 </div>

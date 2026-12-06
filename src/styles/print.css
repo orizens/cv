@@ -3,8 +3,8 @@
 }
 
 @page {
-  size: A4;
-  margin: 7mm 12mm;
+  size: letter;
+  margin: 6mm 12mm;
 }
 
 /* Default (ATS-friendly) print. Every rule below is scoped with
@@ -325,7 +325,6 @@
 
   /* Fit two pages: hide bullets that repeat the role's tagline or add little.
      They stay on screen. */
-  :where(html:not(.print-color)) #highres-biosolutions .project-list-items,
   :where(html:not(.print-color)) #akto-space .project-list-items,
   :where(html:not(.print-color)) [id="1care-ai"] .project-list-items li:last-child {
     display: none !important;
@@ -453,7 +452,7 @@
   }
 
   :where(html:not(.print-color)) .project-card .project-title::after {
-    content: " \2014 ";
+    content: " - ";
   }
 
   :where(html:not(.print-color)) .project-card .project-url.print-only::before {
@@ -536,5 +535,29 @@
   :where(html:not(.print-color)) .project-card .project-url.print-only,
   :where(html:not(.print-color)) .summary-list li {
     font-weight: 400 !important;
+  }
+}
+
+@media print {
+  /* Let sidebar cards (Skills etc.) split across pages so no page is left half empty */
+  :where(html:not(.print-color)) .card {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  :where(html:not(.print-color)) .card-title {
+    margin-bottom: 2pt !important;
+  }
+
+  :where(html:not(.print-color)) .card p {
+    margin: 0 !important;
+  }
+
+  /* Tighter line spacing on wrapped bullets and project lines */
+  :where(html:not(.print-color)) .project-list-items li,
+  :where(html:not(.print-color)) .project-list-items li *,
+  :where(html:not(.print-color)) .project-card,
+  :where(html:not(.print-color)) .project-card * {
+    line-height: 1.3 !important;
   }
 }

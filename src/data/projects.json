@@ -2,7 +2,7 @@
   {
     "role": "Co-Founder & Lead Software Engineer",
     "title": "ReadM",
-    "summary": "AI-powered reading-fluency assessment for K-4 and ESL/ELL students with live teacher reports. Gemini story generation and reading reports, speech AI and OpenAI images.",
+    "summary": "AI-powered reading-fluency assessment for K-4 and ESL/ELL students: Gemini story generation and reading reports, speech AI, live teacher reports.",
     "links": [
       {
         "label": "Visit ReadM",
@@ -13,7 +13,7 @@
   {
     "role": "Open Source Maintainer",
     "title": "ngx-infinite-scroll & Orizens npm packages",
-    "summary": "1.3M+ monthly downloads; used by Google, Microsoft, Amazon, Disney and SAP.",
+    "summary": "1.3M+ monthly downloads; used by Google, Microsoft, Amazon and Disney.",
     "links": [
       {
         "label": "View on npm",
@@ -24,7 +24,7 @@
   {
     "role": "Independent Product",
     "title": "Ittim",
-    "summary": "Jewish prayers app that helps users track and complete their daily prayers, available as a web app and on Google Play.",
+    "summary": "Prayer-tracking web and Android app built on Firebase / Firestore.",
     "links": [
       {
         "label": "Visit Ittim",
@@ -35,7 +35,7 @@
   {
     "role": "Independent Product",
     "title": "Kashrut Check",
-    "summary": "React Native mobile app that checks a photo of a kosher symbol against a list of approved agencies, using on-device ML (TensorFlow Lite); English/Hebrew (i18n, RTL); on Google Play and the App Store.",
+    "summary": "React Native (Expo) iOS and Android app with on-device ML (TensorFlow Lite).",
     "links": [
       {
         "label": "Visit Kashrut Check",
@@ -46,7 +46,7 @@
   {
     "role": "Independent Product",
     "title": "Or-El",
-    "summary": "Fullstack smart display for shuls, showing prayer times, zmanim, announcements, sponsors and weather.",
+    "summary": "Full-stack smart display for synagogues (schedules, announcements, weather).",
     "links": [
       {
         "label": "Visit Or-El",

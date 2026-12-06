@@ -173,7 +173,10 @@ const jsonLd = {
           <Skills skills={skills as SkillsType} />
           <Achievements achievements={achievementsData} />
           <Publications publications={publications as Publication[]} />
-          <Education education={education as EducationItem[]} />
+          <Education
+            education={education as EducationItem[]}
+            languages={languages as LanguageItem[]}
+          />
           <Languages languages={languages as LanguageItem[]} />
         </aside>
       </div>

@@ -14,24 +14,16 @@ const frameworkLibs = skills.libraries.filter(
 );
 
 const groups: { label: string; items: string[] }[] = [
-  { label: "AI Product Engineering", items: skills.ai },
-  { label: "Design Engineering", items: skills.design },
+  { label: "AI / LLM Engineering", items: skills.ai },
   {
-    label: "Architecture",
-    items: [
-      "System Design",
-      "TDD",
-      "BDD",
-      "Micro Frontends",
-      ...architectureLibs,
-    ],
+    label: "Languages & Frameworks",
+    items: [...skills.languages, ...frameworkLibs, ...skills.frameworks],
   },
-  { label: "Core Technologies", items: skills.languages },
   {
-    label: "Frameworks & Platforms",
-    items: [...frameworkLibs, ...skills.frameworks],
+    label: "Design & Architecture",
+    items: [...skills.design, "System Design", "Micro Frontends", ...architectureLibs],
   },
-  { label: "Engineering Quality", items: skills.testing },
+  { label: "Testing & Quality", items: [...skills.testing, "TDD", "BDD"] },
   {
     label: "Leadership & Developer Experience",
     items: skills.other.filter((s) => s !== "Architecture"),
@@ -44,9 +36,13 @@ const groups: { label: string; items: string[] }[] = [
     <Icon icon="brain" isLa />
     Skills
   </h2>
-  <p class="skills-plain print-only">
-    {groups.flatMap((g) => g.items).join(", ")}
-  </p>
+  {
+    groups.map(({ label, items }) => (
+      <p class="skills-plain print-only">
+        <strong>{label}:</strong> {items.join(", ")}
+      </p>
+    ))
+  }
   {
     groups.map(({ label, items }) => (
       <div class="skill-group print-hide">
